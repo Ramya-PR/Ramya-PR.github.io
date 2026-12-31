@@ -1,274 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Ramya Ponnuvel Rajathy | Data & AI Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    /* 1. GLOBAL STYLES & BACKGROUND */
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      background: #0b1120; /* Deep charcoal/blue background */
-      color: #e2e8f0;
-      line-height: 1.6;
-    }
-
-    /* 2. HEADER & PROFILE IMAGE */
-    header {
-      padding: 80px 20px;
-      text-align: center;
-      background: radial-gradient(circle at top, #1e293b 0%, #0b1120 100%);
-    }
-    .profile-img {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      border: 3px solid #22c55e;
-      margin-bottom: 20px;
-      object-fit: cover;
-      box-shadow: 0 4px 20px rgba(34, 197, 94, 0.3);
-    }
-    h1 { font-size: 3rem; margin-bottom: 10px; color: #f8fafc; }
-    h2.subtitle { font-weight: normal; color: #94a3b8; margin-bottom: 20px; }
-
-    /* 3. BUTTONS */
-    .btn {
-      margin: 10px;
-      padding: 12px 24px;
-      background: #22c55e;
-      color: #0b1120;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      display: inline-block;
-      transition: 0.3s;
-    }
-    .btn-outline {
-      background: transparent;
-      border: 2px solid #22c55e;
-      color: #22c55e;
-    }
-    .btn:hover { transform: translateY(-3px); background: #4ade80; }
-
-    /* 4. SECTION LAYOUT (FULL WIDTH BOXES) */
-    .container { padding: 0 20px; }
-    section {
-      background: #1e293b;
-      padding: 50px 40px;
-      border-radius: 24px;
-      margin: 30px auto;
-      max-width: 1000px;
-      border: 1px solid #334155;
-      display: block;
-    }
-    section h2 { color: #22c55e; border-left: 4px solid #22c55e; padding-left: 15px; margin-bottom: 25px; }
-
-    /* 5. SKILL PILLS & LOGOS */
-    .skill-container { display: flex; flex-wrap: wrap; gap: 10px; }
-    .skill-pill {
-      background: #334155;
-      padding: 8px 16px;
-      border-radius: 50px;
-      font-size: 0.85rem;
-      border: 1px solid #475569;
-      color: #cbd5e1;
-    }
-    .logo-grid {
-      display: flex;
-      justify-content: center;
-      gap: 50px;
-      flex-wrap: wrap;
-      filter: grayscale(100%) brightness(1.5);
-      opacity: 0.6;
-      margin-top: 20px;
-    }
-
-    /* 6. PROJECT CARDS */
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: #0f172a;
-      padding: 25px;
-      border-radius: 16px;
-      border: 1px solid #334155;
-      transition: 0.3s;
-    }
-    .card:hover { border-color: #22c55e; transform: translateY(-5px); }
-    .card a { color: #22c55e; text-decoration: none; font-weight: bold; }
-
-    /* 7. EXPERIENCE LIST */
-    .exp-item { margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #334155; }
-    .exp-item:last-child { border-bottom: none; }
-
-    footer { text-align: center; padding: 60px; color: #64748b; font-size: 0.9rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramya Ponnuvel Rajathy</title>
+<meta name="claude:search" content="Personal portfolio website of a senior data analyst. Shows a career route map, data projects with charts and links, work results at Meta, Google and Cisco, tools and contact links. White page with thick coloured transit-map lines. Also called a personal site, online resume or data portfolio.">
+<meta name="description" content="Senior Data Analyst in San Jose, CA. BI, SQL data models and AI automation for Meta, Google and Cisco teams.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111418,#f2f4f6);--soft:light-dark(#50575f,#aab2bb);--rule:light-dark(#d9dde1,#2c333b);--blue:light-dark(#0a5cff,#6b9cff);--red:light-dark(#e6261f,#ff6a62);--amber:#ffb400;--pale:light-dark(#dfe3e7,#303842)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,'Segoe UI',Helvetica,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;line-height:1.15;text-wrap:balance}
+p{max-width:64ch}img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
 
-<header>
-  <img src="https://avatars.githubusercontent.com/u/42068046?s=400&u=4825f4be7f4674d59b13d575be7589b9ac1ec503&v=4" 
-       alt="Ramya Ponnuvel Rajathy" class="profile-img">
-  
-  <h1>Ramya Ponnuvel Rajathy</h1>
-  <h2 class="subtitle">Senior Data Analyst | AI-Driven Analytics & Automation </h2>
-  <p>9+ Years Experience • Ex-Accenture (Google & Cisco) • Tableau Certified</p>
-  
-  <div style="margin-top: 25px;">
-    <a href="#projects" class="btn">View Portfolio</a>
-    <a href="https://www.linkedin.com/in/ramya-ponnuvel/" target="_blank" class="btn btn-outline">LinkedIn Profile</a>
+<style>
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:12px}
+nav a{color:var(--ink);text-decoration:none;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:32px;align-items:center;padding-block:clamp(20px,4vw,48px) 20px}
+.hero img{width:168px;height:168px;border-radius:50%;object-fit:cover}
+.hero p{margin-top:16px;font-size:clamp(18px,2vw,21px);line-height:1.45}
+.map{padding-block:12px clamp(32px,5vw,64px)}
+.map svg{display:block;width:100%;height:auto}.tall{display:none!important}
+.map text{fill:var(--ink);font-family:inherit}.map .n{font-weight:800;font-size:24px}.map .s{font-size:16px;fill:var(--soft)}
+.stop{fill:var(--bg);stroke:var(--ink);stroke-width:6}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:20px}.hero img{width:104px;height:104px;order:-1}.wide{display:none!important}.tall{display:block!important;max-width:420px}}
+</style>
+<div class="wrap">
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#work">Work</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+  <div>
+    <h1>Ramya Ponnuvel Rajathy</h1>
+    <p>Senior Data Analyst in San Jose, California. For 9+ years I have turned unclear business questions into data models, dashboards and automated reports that teams keep using.</p>
   </div>
+  <img src="assets/ramya.jpg" alt="Ramya Ponnuvel Rajathy" width="168" height="168">
 </header>
-
-<div class="container">
-  
-  <section id="logos" style="background: transparent; border: none; text-align: center; padding: 20px;">
-    <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.75rem; margin-bottom: 20px; color: #64748b;">Technical Experience At</p>
-    <div class="logo-grid">
-      <span style="font-size: 1.4rem; font-weight: bold;">GOOGLE</span>
-      <span style="font-size: 1.4rem; font-weight: bold;">CISCO</span>
-      <span style="font-size: 1.4rem; font-weight: bold;">ACCENTURE</span>
-      <span style="font-size: 1.4rem; font-weight: bold;">COGNIZANT</span>
-    </div>
-  </section>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      Senior Data Analyst with a 9-year track record of architecting intelligent data systems for global tech leaders. 
-      I specialize in bridging the gap between raw telemetry data and executive strategy using SQL, Python, and Agentic AI. 
-      My focus is on automating the "boring" parts of data analysis so organizations can move faster toward actionable insights.
-    </p>
-  </section>
-
-  <section id="skills">
-    <h2>Technical Stack</h2>
-    <div class="skill-container">
-      <span class="skill-pill">SQL (BigQuery, PostgreSQL, SAP HANA)</span>
-      <span class="skill-pill">Python (Pandas, NumPy, Scikit-learn)</span>
-      <span class="skill-pill">Tableau Certified Data Analyst</span>
-      <span class="skill-pill">Looker Studio / Google PLX</span>
-      <span class="skill-pill">Agentic AI (Gemini, Claude)</span>
-      <span class="skill-pill">ETL (Informatica PowerCenter)</span>
-      <span class="skill-pill">A/B Testing & Statistics</span>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Featured Projects</h2>
-    <div class="projects">
-      <div class="card">
-        <h3>Agentic AI EDA System</h3>
-        <p>Built autonomous agents that perform deep-dive exploratory data analysis, reducing manual reporting time by 80%.</p>
-        <a href="https://github.com/Ramya-PR/Python_projects/tree/master/gemini_data_cli" target="_blank">View Project →</a>
-      </div>
-      <div class="card">
-        <h3>AI Analytics Workflow</h3>
-        <p>Automated complex customer shopping trend analysis using LLMs for semantic matching and insight generation.</p>
-        <a href="https://github.com/Ramya-PR/Python_projects/tree/master/customer%20shopping%20trends" target="_blank">View Project →</a>
-      </div>
-      <div class="card">
-        <h3>Predictive Churn Model</h3>
-        <p>Leveraged Random Forest and Logistic Regression to identify key indicators for customer retention at scale.</p>
-        <a href="https://github.com/Ramya-PR" target="_blank">View Repository →</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="viz">
-    <h2>Interactive Insights</h2>
-    <p style="margin-bottom: 25px;">Proof of skill: Exploring Retail Store Profit and Sales metrics through interactive BI architecture.</p>
-    
-    <div style="background: #0f172a; border-radius: 16px; padding: 15px; border: 1px solid #334155;">
-      <div class='tableauPlaceholder' id='viz1776367510543' style='position: relative; margin: auto;'>
-        <noscript>
-          <a href='#'>
-            <img alt='Retail Store Profit and Sales ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;3_&#47;3_5_top_n-start_17652362458000&#47;RetailStoreProfitandSales&#47;1_rss.png' style='border: none' />
-          </a>
-        </noscript>
-        <object class='tableauViz' style='display:none;'>
-          <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> 
-          <param name='embed_code_version' value='3' /> 
-          <param name='site_root' value='' />
-          <param name='name' value='3_5_top_n-start_17652362458000&#47;RetailStoreProfitandSales' />
-          <param name='tabs' value='no' />
-          <param name='toolbar' value='yes' />
-          <param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;3_&#47;3_5_top_n-start_17652362458000&#47;RetailStoreProfitandSales&#47;1.png' /> 
-          <param name='animate_transition' value='yes' />
-          <param name='display_static_image' value='yes' />
-          <param name='display_spinner' value='yes' />
-          <param name='display_overlay' value='yes' />
-          <param name='display_count' value='yes' />
-          <param name='language' value='en-GB' />
-        </object>
-      </div>
-    </div>
-
-    <script type='text/javascript'>
-      var divElement = document.getElementById('viz1776367510543');
-      var vizElement = divElement.getElementsByTagName('object')[0];
-      if (divElement.offsetWidth > 800) { 
-        vizElement.style.width='100%';
-        vizElement.style.height=(divElement.offsetWidth*0.75)+'px';
-      } else if (divElement.offsetWidth > 500) { 
-        vizElement.style.width='100%';
-        vizElement.style.height=(divElement.offsetWidth*0.75)+'px';
-      } else { 
-        vizElement.style.width='100%';
-        vizElement.style.height='1577px';
-      }
-      var scriptElement = document.createElement('script');
-      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-      vizElement.parentNode.insertBefore(scriptElement, vizElement);
-    </script>
-  </section>
-
-  <section id="experience">
-    <h2>Experience Highlights</h2>
-    <div class="exp-item">
-      <h3>Google (via Accenture)</h3>
-      <p><em>Senior Data Analyst</em></p>
-      <p>Architected marketing intelligence platforms for 10+ product areas. Optimized BigQuery pipelines to reduce manual analysis effort by 80%.</p>
-    </div>
-    <div class="exp-item">
-      <h3>Cisco (via Accenture)</h3>
-      <p><em>Data Analyst Lead</em></p>
-      <p>Led a team of 5 to resolve 500+ data issues. Automated daily renewal reporting via Python, saving 2 hours of manual work daily.</p>
-    </div>
-  </section>
-
-<section id="thoughts">
-    <h2>Data & AI Thoughts</h2>
-    <div class="card" style="background: transparent; border-color: #22c55e;">
-      <h3>From Dashboards to Decision Engines</h3>
-      <p>I believe the future of BI isn't just "seeing" data, but building AI agents that recommend actions based on that data. Check out my latest technical breakdown on Agentic AI and its impact on the data lifecycle.</p>
-      
-      <a href="https://www.linkedin.com/posts/ramya-ponnuvel_ai-agenticai-generativeai-activity-7430761073437220864-ZwnQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAetzmEBQjaukwBinVVuSxQyTF0C6ePucuM" 
-         target="_blank" 
-         style="color:#22c55e; font-weight:bold; text-decoration:none;">
-         Read the Post on LinkedIn →
-      </a>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Connect</h2>
-    <p>Ready to discuss how Data and AI can transform your business workflows?</p>
-    <p style="margin-top: 20px;">
-      Email: <a href="mailto:ramya.ponnuvelrajathy@gmail.com" style="color:#22c55e;">ramya.ponnuvelrajathy@gmail.com</a><br>
-      Location: San Jose, CA
-    </p>
-  </section>
-
+<div class="map">
+<svg class="wide" viewBox="0 0 1060 260" role="img" aria-label="Career route: Cognizant, data engineering, 2012 to 2014. Cisco, renewals analytics lead, 2019 to 2022. Google, marketing and finance data, 2022 to 2025. Meta, senior data analyst, 2026 to now.">
+  <g fill="none" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#ffb400" d="M20 200H240L300 140"/><path stroke="var(--red)" d="M300 140H560"/><path stroke="var(--blue)" d="M560 140L620 80H1040"/>
+  </g>
+  <g><circle class="stop" cx="70" cy="200" r="14"/><circle class="stop" cx="350" cy="140" r="14"/><circle class="stop" cx="660" cy="80" r="14"/><circle class="stop" cx="930" cy="80" r="14"/></g>
+  <text class="n" x="54" y="164">Cognizant</text><text class="s" x="54" y="240">Data engineer, 2012–14</text>
+  <text class="n" x="336" y="186">Cisco</text><text class="s" x="336" y="209">Renewals analytics lead, 2019–22</text>
+  <text class="n" x="646" y="126">Google</text><text class="s" x="646" y="149">Marketing and finance</text><text class="s" x="646" y="170">data, 2022–25</text>
+  <text class="n" x="916" y="126">Meta</text><text class="s" x="916" y="149">2026 to now</text>
+</svg>
+<svg class="tall" viewBox="0 0 360 372" role="img" aria-label="Career route: Cognizant 2012 to 2014, Cisco 2019 to 2022, Google 2022 to 2025, Meta 2026 to now.">
+  <g fill="none" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#ffb400" d="M24 14V92L54 122"/><path stroke="var(--red)" d="M54 122V200L84 230"/><path stroke="var(--blue)" d="M84 230V356"/>
+  </g>
+  <circle class="stop" cx="24" cy="46" r="11"/><circle class="stop" cx="54" cy="150" r="11"/><circle class="stop" cx="84" cy="246" r="11"/><circle class="stop" cx="84" cy="332" r="11"/>
+  <text class="n" x="52" y="46">Cognizant</text><text class="s" x="52" y="68">Data engineer, 2012–14</text>
+  <text class="n" x="82" y="150">Cisco</text><text class="s" x="82" y="172">Renewals analytics lead, 2019–22</text>
+  <text class="n" x="112" y="246">Google</text><text class="s" x="112" y="268" textLength="228" lengthAdjust="spacingAndGlyphs">Marketing and finance, 2022–25</text>
+  <text class="n" x="112" y="332">Meta</text><text class="s" x="112" y="354">2026 to now</text>
+</svg>
+</div>
 </div>
 
-<footer>
-  <p>© 2026 Ramya Ponnuvel Rajathy | Senior Data Analyst | San Jose, CA</p>
-</footer>
+<style>
+.sec{border-top:8px solid var(--ink);padding-block:clamp(28px,4vw,48px) clamp(40px,6vw,80px)}
+.proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(28px,5vw,72px);padding-block:clamp(28px,4vw,48px);align-items:center}
+.proj+.proj{border-top:1px solid var(--rule)}
+.proj p{margin-top:12px}.meta{color:var(--soft);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:10px}.links a{min-height:44px;display:inline-flex;align-items:center}
+.bars{display:grid;gap:12px}.bars b{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:16px;font-variant-numeric:tabular-nums}
+.bars i{display:block;height:20px;background:var(--pale);margin-top:4px}.bars .hot i{background:var(--red)}.bars.blue .hot i{background:var(--blue)}
+figcaption{font-size:15px;color:var(--soft);margin-bottom:16px}
+.shot{border:1px solid var(--rule)}
+@media(max-width:760px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+<section class="sec" id="projects">
+  <h2>Projects</h2>
 
+  <article class="proj">
+    <div>
+      <h3>Why people leave a budgeting app</h3>
+      <p>I labeled public feedback on a budgeting app from Reddit and Trustpilot with Gemini, then checked the results and fixed a cleaning step that made 90% of it look positive. Price is the top reason people give for leaving, and half of the people who named it are outside the US.</p>
+      <p class="meta">Python, Gemini. 1,639 posts, comments and reviews. Independent project.</p>
+      <div class="links"><a href="budgeting-app.html">Open the dashboard</a></div>
+    </div>
+    <figure><figcaption>Main reason given by 36 people leaving or considering it</figcaption>
+      <div class="bars">
+        <div class="hot"><b><span>Price</span><span>14</span></b><i style="width:100%"></i></div>
+        <div><b><span>App changes and direction</span><span>5</span></b><i style="width:35.7%"></i></div>
+        <div><b><span>Bank sync</span><span>4</span></b><i style="width:28.6%"></i></div>
+        <div><b><span>Missing feature</span><span>4</span></b><i style="width:28.6%"></i></div>
+        <div><b><span>All other reasons</span><span>9</span></b><i style="width:64.3%"></i></div>
+      </div></figure>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Inpatient stays drive 70% of claims cost</h3>
+      <p>Where does the money go in a set of healthcare claims? I broke spending down by claim type, diagnosis (ICD) and procedure (CPT) code, member, and billed versus paid amount.</p>
+      <p class="meta">Tableau. Practice dataset from Analyst Builder.</p>
+      <div class="links"><a href="https://public.tableau.com/app/profile/ramya.ponnuvel.rajathy/viz/Healthcareclaims/HealthcareClaimsCostBreakdown">Open the dashboard</a></div>
+    </div>
+    <figure><figcaption>Amount paid by claim type</figcaption>
+      <div class="bars">
+        <div class="hot"><b><span>Inpatient</span><span>1,092,456</span></b><i style="width:100%"></i></div>
+        <div><b><span>Emergency</span><span>294,441</span></b><i style="width:27%"></i></div>
+        <div><b><span>Outpatient</span><span>129,053</span></b><i style="width:11.8%"></i></div>
+        <div><b><span>Lab</span><span>23,412</span></b><i style="width:2.1%"></i></div>
+        <div><b><span>Pharmacy</span><span>11,382</span></b><i style="width:1%"></i></div>
+      </div></figure>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Tableau Workbook Reader</h3>
+      <p>Moving dashboards to Power BI or Looker starts with finding out what is in them. This web app opens a Tableau workbook and lists its fields, formulas, worksheets and data sources, then rates how hard each piece will be to rebuild.</p>
+      <p class="meta">React, Python (FastAPI), Tableau Server Client.</p>
+      <div class="links"><a href="https://github.com/Ramya-PR/tableau-workbook-reader-final">See the code</a></div>
+    </div>
+    <img class="shot" src="assets/workbook-reader.jpg" width="1110" height="740" alt="The app showing a churn workbook with 25 migration items rated high, medium or low effort">
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Month-to-month customers leave most</h3>
+      <p>I used logistic regression to find what drives churn in a telecom customer dataset, then told the story in Tableau. Overall churn is 26.9% across 6,687 customers, and competitors are the top reason people give.</p>
+      <p class="meta">Python, Tableau. Sample dataset.</p>
+      <div class="links"><a href="https://public.tableau.com/app/profile/ramya.ponnuvel.rajathy/viz/CustomerChurnAnalysis_17646175750850/CustomerChurnAnalysis">Open the story</a></div>
+    </div>
+    <figure><figcaption>Share of customers who left, by contract</figcaption>
+      <div class="bars blue">
+        <div class="hot"><b><span>Month-to-month</span><span>46.3%</span></b><i style="width:100%"></i></div>
+        <div><b><span>One year</span><span>11.3%</span></b><i style="width:24.4%"></i></div>
+        <div><b><span>Two year</span><span>2.8%</span></b><i style="width:6%"></i></div>
+      </div></figure>
+  </article>
+
+  <style>.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:32px;border-top:1px solid var(--rule);padding-top:clamp(28px,4vw,48px)}.trio p{margin-top:10px}.trio h3{font-size:21px}</style>
+  <div class="trio">
+    <div><h3>CareerCraft AI</h3><p>A seven-stage career assistant built on Google ADK 2.0. It blocks personal data first and stops for human approval before moving on.</p><div class="links"><a href="https://github.com/Ramya-PR/Python_projects/tree/master/CareerCraftAI">See the code</a></div></div>
+    <div><h3>Automated data exploration</h3><p>A Gemini CLI workflow for exploratory analysis, with 20+ validation checks to keep the AI's output accurate.</p><div class="links"><a href="https://github.com/Ramya-PR/Python_projects/tree/master/gemini_data_cli">See the code</a></div></div>
+  </div>
+</section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,6fr);gap:12px clamp(24px,4vw,56px);padding-block:28px;border-top:1px solid var(--rule)}
+.sec h2+.job{border-top:0}.big{font-size:clamp(40px,5vw,60px);font-weight:800;line-height:1;letter-spacing:-.02em}
+.big+p{color:var(--soft);font-size:16px;margin-top:6px}.job ul{padding-left:20px;display:grid;gap:8px}
+@media(max-width:860px){.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job ul{grid-column:1/-1}}
+</style>
+<section class="sec" id="work">
+  <h2>Results at work</h2>
+  <div class="job">
+    <div><h3>Meta</h3><p class="meta">Senior Data Analyst, via Wipro<br>Jul 2026 to now</p></div>
+    <div><p class="big">NLU + NLG</p><p>data quality and rules for a Tamil voice assistant</p></div>
+    <ul><li>Investigate voice command failures and decide whether each one needs a rule change or better training data.</li><li>Write, test and review rule-based classification (RBC) rules, including cases where a rule should not apply.</li><li>Check that training and evaluation data is labeled correctly and sounds like natural spoken Tamil.</li><li>Clean up broken and duplicate records, and helped create a glossary and guide that keep reviews consistent.</li><li>Automated team effort reporting, so managers see monthly trends in under 10 minutes instead of hours.</li></ul>
+  </div>
+  <div class="job">
+    <div><h3>Google</h3><p class="meta">Senior Data Analyst, via Accenture<br>Dec 2022 to Feb 2025</p></div>
+    <div><p class="big">80%</p><p>less manual data discovery across 10 product areas</p></div>
+    <ul><li>Designed BigQuery data models and Looker Studio dashboards, and standardized KPIs for Marketing Engineering leaders.</li><li>A/B tested two dashboard designs. The winner raised active users by 33%.</li><li>Built a self-service budget and spend dashboard for 100+ users.</li></ul>
+  </div>
+  <div class="job">
+    <div><h3>Cisco</h3><p class="meta">Lead Data Analyst, Renewals, via Collabera and Accenture<br>Sep 2019 to Oct 2022</p></div>
+    <div><p class="big">70%</p><p>fewer issues with renewal business logic</p></div>
+    <ul><li>Led and mentored five analysts, managing 500+ renewal issues at 4.85 out of 5 customer satisfaction.</li><li>Built self-service Salesforce renewal reports and trained sales, finance and renewal teams to use them.</li><li>Automated daily, weekly and quarterly business review reporting in Python, saving 2 hours a day.</li></ul>
+  </div>
+  <div class="job">
+    <div><h3>Cognizant</h3><p class="meta">Data Engineer, Chennai<br>Jul 2012 to Nov 2014</p></div>
+    <div><p class="big">30%</p><p>faster data loads</p></div>
+    <ul><li>Built Informatica pipelines and data models for healthcare and fintech clients.</li></ul>
+  </div>
+</section>
+
+<style>
+dl{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:14px clamp(24px,4vw,56px);margin-top:28px}dt{font-weight:800}
+@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:16px}}
+</style>
+<section class="sec" id="tools">
+  <h2>Tools</h2>
+  <dl>
+    <dt>Languages</dt><dd>SQL (BigQuery, PostgreSQL, Teradata, SAP HANA, Oracle), Python (Pandas, NumPy, scikit-learn)</dd>
+    <dt>BI and reporting</dt><dd>Tableau, Looker Studio, Salesforce Lightning and Einstein Analytics, SAP BusinessObjects, Excel</dd>
+    <dt>Data engineering</dt><dd>SQL data modeling, ETL, Informatica PowerCenter, data quality and validation</dd>
+    <dt>AI and automation</dt><dd>Claude and Gemini APIs, Google ADK, agentic workflows, Apify, Google Apps Script</dd>
+    <dt>Certifications</dt><dd>Salesforce Certified Tableau Data Analyst, Tableau Desktop Specialist</dd>
+    <dt>Education</dt><dd>B.Tech. in Information Technology, Anna University, Chennai</dd>
+  </dl>
+</section>
+</main>
+
+<style>
+footer{background:#0a5cff;color:#fff;padding-block:clamp(36px,5vw,64px)}footer a{color:#fff}
+footer p{margin-top:12px}footer .links{margin-top:18px;gap:4px 28px}footer .mail{overflow-wrap:anywhere;font-size:clamp(18px,2.4vw,24px)}
+</style>
+<footer id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>I am based in San Jose and write about practical analytics and AI on Substack and LinkedIn.</p>
+  <p class="mail"><a href="mailto:ramya.ponnuvelrajathy@gmail.com">ramya.ponnuvelrajathy@gmail.com</a></p>
+  <div class="links"><a href="https://www.linkedin.com/in/ramya-ponnuvel/">LinkedIn</a><a href="https://automatedinsights.substack.com/">Substack</a><a href="https://public.tableau.com/app/profile/ramya.ponnuvel.rajathy">Tableau Public</a><a href="https://github.com/Ramya-PR">GitHub</a></div>
+</div></footer>
 </body>
 </html>

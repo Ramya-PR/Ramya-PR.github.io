@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budgeting app review intelligence</title>
+<meta name="claude:search" content="Dashboard of public feedback about a budgeting app from Reddit and Trustpilot. Shows why people leave, which parts of the app draw complaints, overall sentiment, suggested actions and how accuracy was checked. White page with blue and red bars. Also a review analysis or voice of customer case study.">
+<meta name="description" content="Why people leave a budgeting app: 1,639 public posts, comments and reviews, labeled with Gemini and checked.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111418,#f2f4f6);--soft:light-dark(#50575f,#aab2bb);--rule:light-dark(#d9dde1,#2c333b);--blue:light-dark(#0a5cff,#3f82f5);--link:light-dark(#0a5cff,#6b9cff);--red:light-dark(#e6261f,#e8524a);--pale:light-dark(#dfe3e7,#3a434d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,'Segoe UI',Helvetica,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+h1,h2,h3,p,ul,ol{margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.02em;max-width:18ch;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,34px);font-weight:800;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:20px;font-weight:800;line-height:1.25}
+p{max-width:66ch}a{color:var(--link);font-weight:600;text-underline-offset:3px}
+.note{color:var(--soft);font-size:15px}
+section{border-top:8px solid var(--ink);padding-block:clamp(28px,4vw,48px) clamp(36px,5vw,64px)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(28px,5vw,72px)}
+.two p{margin-top:14px}
+.row{display:grid;gap:4px;margin-bottom:14px}.row b{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:16px}.row b span:last-child{font-variant-numeric:tabular-nums;text-align:right}
+.bar{display:flex;gap:2px;height:22px}.bar i{display:block;border-radius:0 3px 3px 0}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--soft);margin-bottom:18px}.key span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:7px;background:var(--c)}
+button{font-family:inherit;font-size:16px;font-weight:600;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:is(a,button,summary):focus-visible{outline:3px solid #ffb400;outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:list-item;padding-block:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.scroll{overflow-x:auto}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}table{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding-block:16px clamp(28px,4vw,48px)}header>a{display:inline-flex;min-height:44px;align-items:center}
+header h1{margin-top:clamp(12px,2vw,28px)}header>p{margin-top:16px;font-size:clamp(18px,2vw,21px);line-height:1.45}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(28px,4vw,44px)}
+.figs strong{display:block;font-size:clamp(38px,6vw,72px);line-height:1;font-weight:800;letter-spacing:-.03em}.figs span{display:block;margin-top:8px;color:var(--soft);font-size:16px;line-height:1.35}
+@media(max-width:480px){.figs{gap:14px}.figs span{font-size:14px}}
+</style>
+<div class="wrap">
+<header>
+  <a href="index.html">Ramya Ponnuvel Rajathy</a>
+  <h1>Price is the main reason people give for leaving a budgeting app</h1>
+  <p>I collected public posts, comments and reviews about one budgeting app, labeled them with Gemini, and reviewed every case flagged as someone leaving or thinking about it.</p>
+  <div class="figs">
+    <div><strong>1,639</strong><span>posts, comments and reviews, Jan 2025 to May 2026</span></div>
+    <div><strong>36</strong><span>cases of leaving (21) or considering it (15)</span></div>
+    <div><strong>14</strong><span>of those 36 name price as the main reason</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="two">
+    <div>
+      <h2>Half of those leaving over price are outside the US</h2>
+      <p>Seven of the 14 people who named price said they live in, or pay from, Canada, India, Brazil, Mexico or Korea. Exchange rates raise their cost, and some can't use bank sync there.</p>
+      <p>App changes came second. These people had used the app for years and disliked the redesign, in-app promotion or the product's direction.</p>
+      <p class="note">These are 36 cases, so read them as themes to test, not as a churn rate.</p>
+    </div>
+    <div>
+      <div class="btns" role="group" aria-label="Show"><button id="f-all" data-g="" aria-pressed="true">All 36</button><button id="f-leave" data-g="Leaving" aria-pressed="false">Leaving</button><button id="f-cons" data-g="Considering" aria-pressed="false">Considering</button></div>
+      <div class="key"><span style="--c:var(--red)">Leaving or left</span><span style="--c:var(--blue)">Considering it</span></div>
+      <div id="why" aria-live="polite"></div>
+      <details><summary>See the 36 cases as a table</summary><div class="scroll"><table><thead><tr><th>Month</th><th>Source</th><th>Stage</th><th>Main reason</th></tr></thead><tbody id="cases"></tbody></table></div></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="two">
+    <div>
+      <h2>The apps, pricing and bank sync draw the most criticism</h2>
+      <p>About half of the posts and reviews that mention the web app, mobile app, pricing or bank sync are negative. Reports and credit cards come up far more often, but mostly in a good light.</p>
+      <p class="note">Reddit posts and Trustpilot reviews only. Topics with at least 25 mentions. One post can count in several topics.</p>
+    </div>
+    <div><p class="note" style="margin:0 0 16px">Share of mentions that are negative</p><div id="topics"></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="two">
+    <div>
+      <h2>Most people who post about the app like it</h2>
+      <p>69% of Reddit posts and Trustpilot reviews are positive and 16% are negative. Many are people celebrating a paid-off card or a full month of savings.</p>
+      <p class="note">This describes popular Reddit posts and public reviews, not all customers.</p>
+    </div>
+    <div><div class="key"><span style="--c:var(--blue)">Positive</span><span style="--c:var(--pale)">Neutral</span><span style="--c:var(--red)">Negative</span></div><div id="sent"></div></div>
+  </div>
+</section>
+
+<style>.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px;margin-top:28px}.acts p{margin-top:8px}</style>
+<section>
+  <h2>What I would do next</h2>
+  <div class="acts">
+    <div><h3>Test a lower-priced plan without bank sync</h3><p>Start in one country where sync is weak. Compare sign-ups and renewals with the current plan.</p></div>
+    <div><h3>Let people choose their opening screen</h3><p>Test an option to open on the budget, and watch negative feedback about the app changes.</p></div>
+    <div><h3>Stop asking loyal users to start over</h3><p>Three people with years of history were told to begin a fresh budget, or feared they would be. Count how many accounts are near that limit.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>How I checked the results</h2>
+  <div class="acts">
+    <div><h3>What went wrong first</h3><p>An early version said 90% of feedback was positive. A cleaning step had turned Reddit upvotes into star ratings, then used them to overwrite Gemini's labels. I removed that step.</p></div>
+    <div><h3>What I left out</h3><p>Of 2,689 items collected, 1,050 were in batches where labels may have moved to the wrong review. I dropped those batches. Reddit comments aren't in the sentiment or topic charts, because their labels weren't reliable.</p></div>
+    <div><h3>How accurate it is</h3><p>In a blind check of 100 posts and reviews, a second AI model (Claude) gave the same sentiment as Gemini on 83. The leaving cases were then reviewed one by one with Claude: 34 of Gemini's 63 held up, and 2 it missed were added.</p></div>
+  </div>
+  <p class="note" style="margin-top:28px">Data: popular Reddit posts and comments, and Trustpilot reviews. Tools: Python, Playwright, Gemini, Claude. Independent project, not affiliated with the app or its maker.</p>
+</section>
+</div>
+<script>
+{
+const D={"rows": [{"m": "2026-05", "s": "Trustpilot", "g": "Considering", "r": "Bank sync"}, {"m": "2026-05", "s": "Trustpilot", "g": "Leaving", "r": "Bank sync"}, {"m": "2026-04", "s": "Trustpilot", "g": "Leaving", "r": "Bank sync"}, {"m": "2026-04", "s": "Trustpilot", "g": "Leaving", "r": "Price"}, {"m": "2026-03", "s": "Reddit post", "g": "Considering", "r": "Price"}, {"m": "2026-02", "s": "Reddit post", "g": "Considering", "r": "Too much effort"}, {"m": "2026-01", "s": "Reddit comment", "g": "Considering", "r": "Missing feature"}, {"m": "2025-10", "s": "Reddit post", "g": "Leaving", "r": "Price"}, {"m": "2025-10", "s": "Reddit post", "g": "Leaving", "r": "Price"}, {"m": "2025-10", "s": "Reddit post", "g": "Leaving", "r": "App changes and direction"}, {"m": "2025-10", "s": "Reddit post", "g": "Considering", "r": "Bank sync"}, {"m": "2025-09", "s": "Reddit comment", "g": "Leaving", "r": "Price"}, {"m": "2025-09", "s": "Reddit post", "g": "Leaving", "r": "App changes and direction"}, {"m": "2025-06", "s": "Reddit post", "g": "Leaving", "r": "Missing feature"}, {"m": "2025-05", "s": "Reddit post", "g": "Leaving", "r": "App changes and direction"}, {"m": "2025-05", "s": "Reddit comment", "g": "Leaving", "r": "App changes and direction"}, {"m": "2025-05", "s": "Reddit comment", "g": "Leaving", "r": "Other or not stated"}, {"m": "2025-05", "s": "Reddit comment", "g": "Considering", "r": "Price"}, {"m": "2025-05", "s": "Reddit comment", "g": "Considering", "r": "Other or not stated"}, {"m": "2025-05", "s": "Reddit post", "g": "Considering", "r": "Missing feature"}, {"m": "2025-05", "s": "Reddit comment", "g": "Considering", "r": "Long history not supported"}, {"m": "2025-05", "s": "Reddit post", "g": "Considering", "r": "Long history not supported"}, {"m": "2025-05", "s": "Reddit comment", "g": "Considering", "r": "Long history not supported"}, {"m": "2025-03", "s": "Reddit post", "g": "Considering", "r": "Too much effort"}, {"m": "2025-02", "s": "Reddit post", "g": "Considering", "r": "App changes and direction"}, {"m": "2025-02", "s": "Reddit post", "g": "Leaving", "r": "Price"}, {"m": "2025-02", "s": "Reddit comment", "g": "Leaving", "r": "Price"}, {"m": "2025-02", "s": "Reddit comment", "g": "Considering", "r": "Price"}, {"m": "2025-02", "s": "Reddit comment", "g": "Leaving", "r": "Other or not stated"}, {"m": "2025-02", "s": "Reddit post", "g": "Leaving", "r": "Missing feature"}, {"m": "2025-02", "s": "Reddit post", "g": "Leaving", "r": "Price"}, {"m": "2025-02", "s": "Reddit comment", "g": "Leaving", "r": "Price"}, {"m": "2025-02", "s": "Reddit comment", "g": "Considering", "r": "Price"}, {"m": "2025-02", "s": "Reddit comment", "g": "Leaving", "r": "Other or not stated"}, {"m": "2025-02", "s": "Reddit post", "g": "Leaving", "r": "Price"}, {"m": "2025-01", "s": "Reddit comment", "g": "Leaving", "r": "Price"}], "S": {"reddit_post": [516, 133, 121], "trustpilot": [146, 14, 29]}, "T": [["Web and desktop app", 15, 27], ["Pricing", 18, 35], ["Mobile app", 31, 61], ["Bank sync", 34, 69], ["Data import", 8, 26], ["Getting started", 12, 42], ["Customer support", 10, 38], ["Reports", 16, 175], ["Credit cards", 10, 162]]};
+const $=i=>document.getElementById(i);
+const reasons=[...new Set(D.rows.map(r=>r.r))];
+const count=(r,g)=>D.rows.filter(x=>x.r===r&&(!g||x.g===g)).length;
+const last='Other or not stated';
+const order=reasons.sort((a,b)=>(a===last)-(b===last)||count(b)-count(a));
+const max=count(order[0]);
+const seg=(n,m,c,t)=>n?`<i style="width:${100*n/m}%;background:var(--${c})" title="${t}: ${n}"></i>`:'';
+function draw(g){
+  $('why').innerHTML=order.map(r=>{const l=g==='Considering'?0:count(r,'Leaving'),c=g==='Leaving'?0:count(r,'Considering');
+    return `<div class="row"><b><span>${r}</span><span>${l+c}</span></b><div class="bar">${seg(l,max,'red','Leaving')}${seg(c,max,'blue','Considering')}</div></div>`}).join('');
+  $('cases').innerHTML=D.rows.filter(r=>!g||r.g===g).map(r=>`<tr><td>${r.m}</td><td>${r.s}</td><td>${r.g}</td><td>${r.r}</td></tr>`).join('');
+}
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.g)}));
+draw('');
+$('topics').innerHTML=D.T.map(([t,n,k])=>`<div class="row"><b><span>${t}</span><span>${Math.round(100*n/k)}% <span class="note">(${n} of ${k})</span></span></b><div class="bar" title="${t}: ${n} of ${k} negative"><i style="width:${100*n/k}%;background:var(--red)"></i><i style="flex:1;background:var(--pale)"></i></div></div>`).join('');
+$('sent').innerHTML=[['Reddit posts',D.S.reddit_post],['Trustpilot reviews',D.S.trustpilot]].map(([t,[p,u,n]])=>{const k=p+u+n,q=x=>Math.round(100*x/k);
+  return `<div class="row"><b><span>${t} <span class="note">(${k})</span></span><span>${q(p)}% / ${q(u)}% / ${q(n)}%</span></b><div class="bar">${seg(p,k,'blue','Positive')}${seg(u,k,'pale','Neutral')}${seg(n,k,'red','Negative')}</div></div>`}).join('');
+}
+</script>
+</body>
+</html>
